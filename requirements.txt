@@ -1,0 +1,7 @@
+streamlit
+numpy
+scikit-fuzzy
+joblib
+pandas
+plotly
+scikit-learn
